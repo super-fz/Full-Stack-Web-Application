@@ -1,6 +1,6 @@
 # Full-Stack-Web-Application
 This is a full-stack web application built using MongoDB, Express.js, React, and Node.js, AKA the MERN stack.
-This project consists of an end-to-end process through setting up the development environment and creating dynamic, responsive applications using RESTful APIs, databases, and interactive front-end interfaces from scratch.
+This project consists of an end-to-end process from setting up the development environment to creating a dynamic, responsive application using RESTful APIs, databases, and interactive front-end interfaces from scratch.
 
 **Tech Stack:**
 
